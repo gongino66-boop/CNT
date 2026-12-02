@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CNT Overlay — تحميل البرنامج</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --card: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #2f81f7;
+      --accent-hover: #1f6feb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Segoe UI", Tahoma, sans-serif; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      width: 100%;
+      max-width: 560px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(47, 129, 247, 0.15);
+      color: #58a6ff;
+      border: 1px solid rgba(47, 129, 247, 0.35);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 13px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 26px; margin-bottom: 10px; }
+    p { color: var(--muted); line-height: 1.7; margin-bottom: 20px; font-size: 15px; }
+    .meta {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      margin-bottom: 22px;
+      font-size: 14px;
+      display: grid;
+      gap: 8px;
+    }
+    .btn {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 600;
+      padding: 13px 18px;
+      border-radius: 10px;
+      transition: background 0.2s ease;
+    }
+    .btn:hover { background: var(--accent-hover); }
+    .note {
+      margin-top: 16px;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <span class="badge">الإصدار الجديد • Windows</span>
+    <h1>CNT Overlay</h1>
+    <p>أداة تراكب لوحة المفاتيح لنظام ويندوز مع التحديثات والمزايا الجديدة.</p>
+
+    <div class="meta">
+      <div><strong>رقم الإصدار:</strong> v1.1.0</div>
+      <div><strong>نظام التشغيل:</strong> Windows 10 / 11 (64-bit)</div>
+      <div><strong>المحتوى:</strong> ملف البرنامج + دليل الاستخدام السريع</div>
+    </div>
+
+    <a class="btn" href="ضع_رابط_التحميل_المباشر_هنا" download>تحميل الإصدار الجديد</a>
+
+    <p class="note">ملاحظة: إذا ظهر تحذير من متصفح أو Windows SmartScreen لملف جديد، يمكنك متابعة التحميل أو التشغيل بعد التحقق من المصدر.</p>
+  </main>
+</body>
+</html>
